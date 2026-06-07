@@ -105,16 +105,13 @@ Habit Tracker
 ## 📸 Screenshots
 
 ### Dashboard
+<img src="./screenshots/dashboard.png" width="100%" />
 
-<img width="100%" alt="Dashboard Screenshot" src="YOUR_SCREENSHOT_URL">
+### Analytics
+<img src="./screenshots/analytics.png" width="100%" />
 
-### Habit Tracking
-
-<img width="100%" alt="Habit Tracking Screenshot" src="YOUR_SCREENSHOT_URL">
-
-### Analytics & Charts
-
-<img width="100%" alt="Analytics Screenshot" src="YOUR_SCREENSHOT_URL">
+### Login
+<img src="./screenshots/login.png" width="100%" />
 
 ---
 
