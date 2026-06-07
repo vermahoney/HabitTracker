@@ -110,8 +110,8 @@ Habit Tracker
 ### Analytics
 <img src="./screenshots/analytics.png" width="100%" />
 
-### Login
-<img src="./screenshots/login.png" width="100%" />
+### signup
+<img src="./screenshots/signup.png" width="100%" />
 
 ---
 
@@ -120,7 +120,7 @@ Habit Tracker
 ### Clone Repository
 
 ```bash
-git clone https://github.com/yourusername/habit-tracker.git
+git clone https://github.com/vermahoney/habit-tracker.git
 
 cd habit-tracker
 ```
